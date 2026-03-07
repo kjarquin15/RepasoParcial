@@ -127,10 +127,7 @@ public class Main {
     	            if(i % 3 == 0 && i % 2 != 0){
     	                System.out.println(i);
     	            }
-
     	        }
-
-
     	        // EJERCICIO 8
     	        System.out.println("\n----- EJERCICIO 8 -----");
 
