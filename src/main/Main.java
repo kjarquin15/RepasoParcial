@@ -301,5 +301,141 @@ public class Main {
     }else{
         System.out.println("No hay negativos");
     }
-    	}
+    System.out.println("\n======================================");
+    System.out.println(" PARTE 5 – PATRONES Y TRANSFORMACIONES ");
+    System.out.println("======================================");
 
+
+    // EJERCICIO 16
+    System.out.println("\n----- EJERCICIO 16 -----");
+
+    int n16 = sc.nextInt();
+
+    for(int k = 1; k <= n16; k++){
+        System.out.println(k * 6);
+    }
+
+
+    // EJERCICIO 17
+    System.out.println("\n----- EJERCICIO 17 -----");
+
+    int n17 = sc.nextInt();
+
+    while(n17 % 2 == 0){
+        n17 /= 2;
+    }
+
+    if(n17 == 1){
+        System.out.println("Es potencia de 2");
+    }else{
+        System.out.println("No es potencia de 2");
+    }
+
+
+    // EJERCICIO 18
+    System.out.println("\n----- EJERCICIO 18 -----");
+
+    int n18 = sc.nextInt();
+    int invertido = 0;
+
+    while(n18 > 0){
+
+        int digito = n18 % 10;
+        invertido = invertido * 10 + digito;
+
+        n18 /= 10;
+    }
+
+    System.out.println("Numero invertido: " + invertido);
+
+
+    // EJERCICIO 19
+    System.out.println("\n----- EJERCICIO 19 -----");
+
+    int n19 = sc.nextInt();
+
+    int suma19 = (n19*(n19+1))/2;
+
+    if(suma19 % 2 == 0){
+        System.out.println("La suma es par");
+    }else{
+        System.out.println("La suma es impar");
+    }
+    // EJERCICIO 20
+    System.out.println("\n----- EJERCICIO 20 -----");
+    double c = sc.nextDouble();
+    double f = (c * 9/5) + 32;
+    System.out.println("Fahrenheit: " + f);
+    	}
+System.out.println("\n======================================");
+System.out.println(" PARTE 5 – PATRONES Y TRANSFORMACIONES ");
+System.out.println("======================================");
+
+
+// EJERCICIO 16
+System.out.println("\n----- EJERCICIO 16 -----");
+
+int n16 = sc.nextInt();
+
+for(int k = 1; k <= n16; k++){
+    System.out.println(k * 6);
+}
+
+
+// EJERCICIO 17
+System.out.println("\n----- EJERCICIO 17 -----");
+
+int n17 = sc.nextInt();
+
+while(n17 % 2 == 0){
+    n17 /= 2;
+}
+
+if(n17 == 1){
+    System.out.println("Es potencia de 2");
+}else{
+    System.out.println("No es potencia de 2");
+}
+
+
+// EJERCICIO 18
+System.out.println("\n----- EJERCICIO 18 -----");
+
+int n18 = sc.nextInt();
+int invertido = 0;
+
+while(n18 > 0){
+
+    int digito = n18 % 10;
+    invertido = invertido * 10 + digito;
+
+    n18 /= 10;
+}
+
+System.out.println("Numero invertido: " + invertido);
+
+
+// EJERCICIO 19
+System.out.println("\n----- EJERCICIO 19 -----");
+
+int n19 = sc.nextInt();
+
+int suma19 = (n19*(n19+1))/2;
+
+if(suma19 % 2 == 0){
+    System.out.println("La suma es par");
+}else{
+    System.out.println("La suma es impar");
+}
+
+
+// EJERCICIO 20
+System.out.println("\n----- EJERCICIO 20 -----");
+
+double c = sc.nextDouble();
+
+double f = (c * 9/5) + 32;
+
+System.out.println("Fahrenheit: " + f);
+} 
+}
