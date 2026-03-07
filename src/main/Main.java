@@ -140,5 +140,166 @@ public class Main {
     	        }else{
     	            System.out.println("Noche");
     	        }
+    	        System.out.println("\n======================================");
+    	        System.out.println(" PARTE 3 – USO DE SWITCH ");
+    	        System.out.println("======================================");
 
+
+    	        // EJERCICIO 9
+    	        System.out.println("\n----- EJERCICIO 9 -----");
+
+    	        int num = sc.nextInt();
+
+    	        switch(num){
+
+    	            case 1:
+    	                System.out.println("I");
+    	                break;
+
+    	            case 2:
+    	                System.out.println("II");
+    	                break;
+
+    	            case 3:
+    	                System.out.println("III");
+    	                break;
+
+    	            case 4:
+    	                System.out.println("IV");
+    	                break;
+
+    	            case 5:
+    	                System.out.println("V");
+    	                break;
+
+    	            default:
+    	                System.out.println("Numero invalido");
+
+    	        }
+
+
+    	        // EJERCICIO 10
+    	        System.out.println("\n----- EJERCICIO 10 -----");
+
+    	        System.out.println("1 Sumar");
+    	        System.out.println("2 Restar");
+    	        System.out.println("3 Multiplicar");
+
+    	        int opcion = sc.nextInt();
+
+    	        int a = sc.nextInt();
+    	        int b = sc.nextInt();
+
+    	        switch(opcion){
+
+    	            case 1:
+    	                System.out.println(a + b);
+    	                break;
+
+    	            case 2:
+    	                System.out.println(a - b);
+    	                break;
+
+    	            case 3:
+    	                System.out.println(a * b);
+    	                break;
+    	        }
+    	    }
+    System.out.println("\n======================================");
+    System.out.println(" PARTE 4 – ANALISIS NUMERICO ");
+    System.out.println("======================================");
+
+
+    // EJERCICIO 11
+    System.out.println("\n----- EJERCICIO 11 -----");
+
+    int a11 = sc.nextInt();
+    int b11 = sc.nextInt();
+
+    int mayor = Math.max(a11, b11);
+    int menor = Math.min(a11, b11);
+    int diferencia = Math.abs(a11 - b11);
+
+    System.out.println("Mayor: " + mayor);
+    System.out.println("Menor: " + menor);
+    System.out.println("Diferencia: " + diferencia);
+
+
+    // EJERCICIO 12
+    System.out.println("\n----- EJERCICIO 12 -----");
+
+    int n12 = sc.nextInt();
+
+    for(int i = 1; i <= 10; i++){
+        System.out.println(n12 + " / " + i + " = " + (n12/(double)i));
+    }
+
+
+    // EJERCICIO 13
+    System.out.println("\n----- EJERCICIO 13 -----");
+
+    int n13 = sc.nextInt();
+    int contador = 0;
+
+    while(n13 > 0){
+
+        int digito = n13 % 10;
+
+        if(digito % 2 == 0){
+            contador++;
+        }
+
+        n13 /= 10;
+    }
+
+    System.out.println("Cantidad de digitos pares: " + contador);
+
+
+    // EJERCICIO 14
+    System.out.println("\n----- EJERCICIO 14 -----");
+
+    int n14 = sc.nextInt();
+
+    int suma14 = 0;
+    int i = 1;
+
+    while(suma14 < n14){
+
+        suma14 += i;
+        i++;
+
+    }
+
+    if(suma14 == n14){
+        System.out.println("Es triangular");
+    }else{
+        System.out.println("No es triangular");
+    }
+
+
+    // EJERCICIO 15
+    System.out.println("\n----- EJERCICIO 15 -----");
+
+    int n15 = sc.nextInt();
+
+    int suma15 = 0;
+    int contador15 = 0;
+
+    for(int j = 1; j <= n15; j++){
+
+        int num = sc.nextInt();
+
+        if(num < 0){
+            suma15 += num;
+            contador15++;
+        }
+
+    }
+
+    if(contador15 > 0){
+        System.out.println("Promedio: " + (double)suma15/contador15);
+    }else{
+        System.out.println("No hay negativos");
+    }
+    	}
 
