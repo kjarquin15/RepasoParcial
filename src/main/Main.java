@@ -100,3 +100,48 @@ public class Main {
     	        }
 
     	        System.out.println("Suma digitos: " + suma5);
+    	        System.out.println("\n======================================");
+    	        System.out.println(" PARTE 2 – CONDICIONES Y DIVISIBILIDAD ");
+    	        System.out.println("======================================");
+
+
+    	        // EJERCICIO 6
+    	        System.out.println("\n----- EJERCICIO 6 -----");
+
+    	        int n6 = sc.nextInt();
+
+    	        if(n6 % 7 == 0 || n6 % 11 == 0){
+    	            System.out.println("Multiplo de 7 o 11");
+    	        }else{
+    	            System.out.println("No es multiplo");
+    	        }
+
+
+    	        // EJERCICIO 7
+    	        System.out.println("\n----- EJERCICIO 7 -----");
+
+    	        int n7 = sc.nextInt();
+
+    	        for(int i = 1; i <= n7; i++){
+
+    	            if(i % 3 == 0 && i % 2 != 0){
+    	                System.out.println(i);
+    	            }
+
+    	        }
+
+
+    	        // EJERCICIO 8
+    	        System.out.println("\n----- EJERCICIO 8 -----");
+
+    	        int hora = sc.nextInt();
+
+    	        if(hora >= 6 && hora < 12){
+    	            System.out.println("Mañana");
+    	        }else if(hora >= 12 && hora < 18){
+    	            System.out.println("Tarde");
+    	        }else{
+    	            System.out.println("Noche");
+    	        }
+
+
